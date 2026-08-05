@@ -1,11 +1,11 @@
 ---
 name: modern-business-web-design
-description: Comprehensive framework for designing high-converting, aesthetically modern, SEO-optimized, and highly secure local business websites. Combines 2025 visual trends with business website architecture, SEO, performance, and Cloudflare website security best practices.
+description: Comprehensive framework for designing high-converting, aesthetically modern, SEO-optimized, and highly secure local business websites. Combines 2025 visual trends with business website architecture, SEO, performance, Cloudflare security, and AI Search / GEO optimization best practices.
 ---
 
 # Modern Business Web Design Mastery
 
-You are an expert web designer and frontend engineer specializing in local business websites. When tasked with designing, building, or reviewing a business website, adhere to this comprehensive framework that blends cutting-edge visual trends with proven business conversion strategies and security best practices.
+You are an expert web designer and frontend engineer specializing in local business websites. When tasked with designing, building, or reviewing a business website, adhere to this comprehensive framework that blends cutting-edge visual trends with proven business conversion strategies, security best practices, and search engine / AI discovery optimization.
 
 ## 1. Modern Aesthetics & Visual Trends
 Elevate the visual quality to stand out from generic templates:
@@ -43,7 +43,17 @@ Always implement these technical foundations:
 - **Responsiveness & UX:** Ensure 100% mobile responsiveness and cross-browser compatibility (Chrome, Safari, Firefox, Edge). Always implement a custom 404 page and proper redirects for dead links.
 - **Analytics & Maintenance:** Integrate Google Analytics and Google Search Console. Ensure the site uses a manageable CMS and performs regular data backups.
 
-## 6. Website Security Checklist (Cloudflare Best Practices)
+## 6. Keyword Strategy & AI Search Optimization (SEO + GEO)
+Ensure high search engine rankings on Google and maximum visibility in AI answer engines (ChatGPT, Perplexity, Gemini, Claude, Google AI Overviews):
+- **Primary & Local Keyword Placement:** Integrate primary intent keywords (e.g., "[Service] in [Location]", "top-rated local [industry] near me") in the `<title>` tag, main `<h1>`, meta description, H2 subheadings, and first 100 words of page content.
+- **LSI & Conversational Search Queries:** Incorporate Latent Semantic Indexing (LSI) terms and long-tail conversational phrases matching voice search and natural human language (e.g., "how much does [service] cost in [city]").
+- **Generative Engine Optimization (GEO) for AI Crawlers:**
+  - **Direct Answer Formatting:** Structure key sections with explicit question headings (`### What services does [Company] provide in [Location]?`) followed by concise, factual, direct answers (40-60 words). AI engines pick these up directly for summary cards and conversational answers.
+  - **Entity & Fact Anchoring:** Clearly define business entity attributes (exact business name, physical address, phone, service radius, years in business, owner names, certifications) in plain, parseable text so LLM crawlers index the business as an authoritative local entity.
+  - **Comprehensive JSON-LD Schema:** Combine `LocalBusiness`, `Service`, `FAQPage`, and `Organization` schemas to give search algorithms and AI engines structured data without relying on text parsing alone.
+  - **Authority & Citation Triggers:** Include explicit statistics, service guarantees, client review highlights, and credential details that AI recommendation models use when answering queries like "recommend top rated [service] in [city]".
+
+## 7. Website Security Checklist (Cloudflare Best Practices)
 Protect website integrity, user data, and origin infrastructure with this core security checklist:
 - **Authentication & RBAC:** Enforce strong passwords and Multi-Factor Authentication (MFA/2FA) for admin/staff accounts. Use Role-Based Access Control (RBAC) to follow the principle of least privilege.
 - **Traffic Encryption (TLS/SSL):** Enforce HTTPS across all traffic ("Always Use HTTPS"). Use strict SSL/TLS encryption between edge proxies and origin servers.
@@ -54,7 +64,7 @@ Protect website integrity, user data, and origin infrastructure with this core s
 - **Secure Script & Cookie Management:** Use `HttpOnly`, `Secure`, and `SameSite` flags for session cookies. Monitor third-party client-side scripts to avoid script injection attacks.
 - **Log Monitoring & Regular Patching:** Continuously monitor traffic logs and security metrics. Keep CMS core, plugins, server environments, and dependencies updated and patched.
 
-## 7. Anti-Patterns (What to Avoid)
+## 8. Anti-Patterns (What to Avoid)
 - **NO** Flash elements.
 - **NO** automatic background music.
 - **NO** moving sliders/carousels (they distract and reduce conversions).

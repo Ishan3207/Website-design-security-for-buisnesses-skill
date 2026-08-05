@@ -1,10 +1,10 @@
 # Modern Business Web Design Mastery Skill
 
-A comprehensive AI agent skill and design framework for building high-converting, aesthetically modern, SEO-optimized, and secure websites for local businesses.
+A comprehensive AI agent skill and design framework for building high-converting, aesthetically modern, SEO-optimized, highly secure, and AI-search visible websites for local businesses.
 
 ## Why This Skill Is Useful
 
-Designing websites for small and medium-sized local businesses requires a unique balance between high-end visual design, clear conversion paths, technical SEO, and strong web security. Generic web design prompts often produce bland template designs or assume enterprise-level content volumes that small businesses simply do not have.
+Designing websites for small and medium-sized local businesses requires a unique balance between high-end visual design, clear conversion paths, technical SEO, Generative Engine Optimization (GEO), and strong web security. Generic web design prompts often produce bland template designs or assume enterprise-level content volumes that small businesses simply do not have.
 
 This skill solves these challenges by providing AI coding assistants and web developers with a structured, production-ready specification:
 
@@ -12,7 +12,8 @@ This skill solves these challenges by providing AI coding assistants and web dev
 2. Sparse Content Handling: Handles local businesses with limited content gracefully. It offers fallbacks such as single-page scrolling navigation, lead-focused call-to-actions, staff expertise highlights, and clean removal of empty newsletter or social blocks.
 3. Complete Architecture & Layout Strategy: Details structure for homepages, service pages, location-specific pages, contact forms with anti-spam features, and content-boosting blog layouts.
 4. Technical SEO and Performance: Built-in standards for ccTLD domain structure, LocalBusiness schema markup, cross-browser compatibility, mobile responsiveness, and browser caching.
-5. Cloudflare Security Best Practices: Implements a 10-step website security checklist covering TLS/SSL encryption, WAF rules, DDoS mitigation, origin IP masking, DNSSEC, and secure cookie handling.
+5. Keyword Strategy & AI Search Optimization (SEO + GEO): Guides primary keyword placement, LSI/voice search terms, direct Q&A formatting for LLM summary cards, entity fact-anchoring, and rich multi-schema markup so websites rank higher on Google search results and show up prominently in AI research/recommendations (ChatGPT, Perplexity, Gemini, Claude, Google AI Overviews).
+6. Cloudflare Security Best Practices: Implements a 10-step website security checklist covering TLS/SSL encryption, WAF rules, DDoS mitigation, origin IP masking, DNSSEC, and secure cookie handling.
 
 ---
 
